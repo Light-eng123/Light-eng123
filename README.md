@@ -16,7 +16,7 @@
   </a>
 </p>
 
-### > Hey there! I'm justelytra 👋
+### > Hey there! I'm light 👋
 
 <table>
   <tr>
